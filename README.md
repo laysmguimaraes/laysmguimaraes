@@ -37,7 +37,7 @@
  </a>
 </p>
 <!--  -->
-<img align="right" width="32%"alt="Uni" src="https://media1.tenor.com/m/xW2yC04b8rgAAAAC/monet.gif" />
+<img align="right" width="35%"alt="Uni" src="https://media1.tenor.com/m/xW2yC04b8rgAAAAC/monet.gif" />
  
 <img src="https://media.giphy.com/media/ObNTw8Uzwy6KQ/giphy.gif" width="30px">&nbsp;***Sobre Mim***
 
