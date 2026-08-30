@@ -1,16 +1,85 @@
-## Hi there 👋
+<!-- ====================================================== -->
 
-<!--
-**laysmguimaraes/laysmguimaraes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<!-- BANNER / HEADER -->
 
-Here are some ideas to get you started:
+<!-- ====================================================== -->
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<div align="center">
+
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThF5cf9Vdwx9ZlSgVdWapYIGEXirhbXeG72iak62I1NpJSVQSc4BZ3UmGk&s=10" width="80%">
+
+<br><br>
+ 
+ <p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=F5429B&center=true&vCenter=true&width=550&lines=%3E+print(%22Hello%2C+World!%22)%3B;%3E+const+dev+%3D+%22Lays%22%3B;%3E+welcome_to_my_universe()%3B" alt="Code Typing Animation" />
+</p>
+
+# ‍ 𝔏𝔞𝔶𝔰 𝔊𝔲𝔦𝔪𝔞𝔯𝔞𝔢𝔰
+
+
+<p align="center">
+    <a href="https://www.linkedin.com/in/lays-m-guimar%C3%A3es-12019a259" target="_blank">
+        <img 
+            alt="LinkedIn" 
+            title="Me encontre no LinkedIn" 
+            src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" 
+        />
+    </a>
+    <a href="mailto:laysmartinsg2005@gmail.com" target="_blank">
+    <img src="https://img.shields.io/badge/Gmail-e63244?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+</a>
+    <a href="https://github.com/laysmguimaraes?tab=repositories&sort=stargazers">
+        <img 
+            alt="Total de estrelas" 
+            title="Total de estrelas GitHub" 
+            src="https://custom-icon-badges.demolab.com/github/stars/laysmguimaraes?color=f26fb0&style=for-the-badge&labelColor=f5429b&logo=star&label=estrelas"
+        />
+ </a>
+</p>
+<!--  -->
+<img align="right" width="32%"alt="Uni" src="https://media1.tenor.com/m/xW2yC04b8rgAAAAC/monet.gif" />
+ 
+<img src="https://media.giphy.com/media/ObNTw8Uzwy6KQ/giphy.gif" width="30px">&nbsp;***Sobre Mim***
+
+Atualmente, curso o  **5º semestre** de **Ciência da Computação**, sempre fui atraída por ideias novas e pela minha curiosidade genuína de entender as engrenagens invisíveis que fazem tudo funcionar
+
+Gosto de explorar diferentes áreas da tecnologia, desde a lógica de código e estruturas de dados até o desenvolvimento de interfaces funcionais. 
+
+Fora do terminal, mantenho a criatividade ativa pintando, lendo, fazendo caminhadas e observando o céu
+
+
+```text
+⨳ Ciência da Computação
+⨲ Desenvolvimento de Software
+⨢ Algoritmos & Estruturas de Dados
+⨞ Modelagem de Dados
+⨀ Analise e Requisitos
+```
+**🎓 Formação & Diferenciais:**
+* → Capacitação em **Administração & Gestão** (220h)
+* 🇫🇷 **Francês:** Nível Intermediário–Avançado
+
+### ⌨️ Linguagens e Tecnologias
+
+
+<h4> Languages </h4>
+<span> 
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white">
+ <img src="https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white">
+  <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54">
+
+
+
+</span> 
+
+
+<br/>
+<br/>
+
+<p align="center">
+  <i>❝ Dentro de nós há uma coisa que não tem nome, essa coisa é o que somos. ❞</i><br>
+  <sub style="letter-spacing: 2px;">— JOSÉ SARAMAGO</sub>
+</p>
+
+
