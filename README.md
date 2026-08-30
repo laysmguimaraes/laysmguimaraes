@@ -4,17 +4,17 @@
 
 <!-- ====================================================== -->
 
-<div align="center">
-
-<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThF5cf9Vdwx9ZlSgVdWapYIGEXirhbXeG72iak62I1NpJSVQSc4BZ3UmGk&s=10" width="80%">
-
-<br><br>
+<div  <br><br>
+<div style="width: 100%; height: 350px; overflow: hidden; position: relative;"> 
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThF5cf9Vdwx9ZlSgVdWapYIGEXirhbXeG72iak62I1NpJSVQSc4BZ3UmGk&s=10" style="width: 100%; position: absolute; top: 50%; transform: translateY(-50%);" />
+</div>
  
- <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=F5429B&center=true&vCenter=true&width=550&lines=%3E+print(%22Hello%2C+World!%22)%3B;%3E+const+dev+%3D+%22Lays%22%3B;%3E+welcome_to_my_universe()%3B" alt="Code Typing Animation" />
+<p align="center">
+     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=1000&pause=2000&color=F5429B&center=true&vCenter=true&width=550&lines=%3E+print(%22Hello%2C+World!%22)%3B;%3E+const+dev+%3D+%22Lays%22%3B;%3E+welcome_to_my_universe()%3B" alt="Code Typing Animation" />
 </p>
 
-# ‍ 𝔏𝔞𝔶𝔰 𝔊𝔲𝔦𝔪𝔞𝔯𝔞𝔢𝔰
+
+<h1 align="center">𝔏𝔞𝔶𝔰 𝔊𝔲𝔦𝔪𝔞𝔯𝔞𝔢𝔰</h1>
 
 
 <p align="center">
