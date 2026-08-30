@@ -37,7 +37,10 @@
  </a>
 </p>
 <!--  -->
-<img align="right" width="35%"alt="Uni" src="https://media1.tenor.com/m/xW2yC04b8rgAAAAC/monet.gif" />
+
+<img align="right" width="300px" alt="Animacao" src="https://media1.tenor.com/m/xW2yC04b8rgAAAAC/monet.gif" />
+
+ 
  
 <img src="https://media.giphy.com/media/ObNTw8Uzwy6KQ/giphy.gif" width="30px">&nbsp;***Sobre Mim***
 
@@ -55,27 +58,27 @@ Fora do terminal, mantenho a criatividade ativa pintando, lendo, fazendo caminha
 ⨞ Modelagem de Dados
 ⨀ Analise e Requisitos
 ```
-**🎓 Formação & Diferenciais:**
-* → Capacitação em **Administração & Gestão** (220h)
-* 🇫🇷 **Francês:** Nível Intermediário–Avançado
+<br clear="both"/>
+<div align="center">
+  <h3>🎓 Formação & Diferenciais</h3>
+  <p>
+    📊 Capacitação em <b>Administração & Gestão</b> (220h)<br>
+    🇫🇷 <b>Francês:</b> Nível Intermediário–Avançado
+  </p>
+</div>
 
-### ⌨️ Linguagens e Tecnologias
+<br />
 
-
-<h4> Languages </h4>
-<span> 
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white">
- <img src="https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white">
-  <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54">
-
-
-
-</span> 
-
-
-<br/>
-<br/>
+<div align="center">
+  <h3>⌨️ Linguagens e Tecnologias</h3>
+  <h4>Languages</h4>
+  <p>
+    <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+    <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+    <img src="https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
+    <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" />
+  </p>
+</div>
 
 <p align="center">
   <i>❝ Dentro de nós há uma coisa que não tem nome, essa coisa é o que somos. ❞</i><br>
