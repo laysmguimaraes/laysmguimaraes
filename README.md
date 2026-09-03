@@ -80,9 +80,58 @@ Fora do terminal, mantenho a criatividade ativa pintando, lendo, fazendo caminha
   </p>
 </div>
 
+
+<h2 align="center">Projetos</h2>
+
+
+### 📊 Analise Estruturas de Dados
+
+
+**Linguagem:** Python
+
+Neste trabalho, foram desenvolvidos e analisados algoritmos utilizando arrays e matrizes. O objetivo foi compreender na prática o funcionamento dos algoritmos de busca e ordenação e observar como o aumento da quantidade de elementos influencia no número de operações realizadas.
+
+Foram utilizados algoritmos como Bubble Sort, Quick Sort e Busca Sequencial, realizando testes com diferentes tamanhos de dados. Com os resultados, foi possível comparar o desempenho dos algoritmos e entender melhor suas diferenças e eficiência na prática.
+
+
+
+**Conceitos trabalhados:**
+
+```text
+Analise de comportamento de estrutura de dados e algoritmo
+Array
+Matrizes
+Ordenação e Busca
+```
+### 📦 Gestão de estoque ERP
+
+**Linguagem:** Python
+
+Projeto de faculdade que simula, em Python, um sistema de gestão de estoque (ERP). 
+O programa permite cadastrar produtos, registrar vendas e compras, salvar os dados 
+em um arquivo (`erp_dados.json`) e visualizar relatórios e gráficos gerenciais para 
+apoiar a tomada de decisão.
+
+**Conceitos trabalhados:**
+
+```text
+Cadastro de Produtos
+Registro de vendas e Compras
+Registra Compra
+Exclui Produtos
+Gera relatorios simples
+```
+
+
+---
+
+<h2 align="center"> Obrigada pela visita </h2>
+    
 <p align="center">
   <i>❝ Dentro de nós há uma coisa que não tem nome, essa coisa é o que somos. ❞</i><br>
   <sub style="letter-spacing: 2px;">— JOSÉ SARAMAGO</sub>
 </p>
 
-
+<p align="center">
+    <img src="https://media.tenor.com/OFkETBzqZ7IAAAAi/hi.gif" width="100px">&nbsp;
+</p>
